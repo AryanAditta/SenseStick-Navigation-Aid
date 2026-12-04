@@ -10,6 +10,10 @@ This project led to the first-author paper:
 
 **A. R. Aditta, P. K. Das, U. R. Arshee and A. B. M. Aowlad Hossain, “SenseStick: A Bangla-English Edge-AI Cane for Road-Safety and Biomedical Reliability Monitoring,” IEEE BECITHCON 2026.**
 
+[Author copy](https://drive.google.com/file/d/1JmnCS7p8Dzb2zTmdsTr73tODk1t7eSe9/view?usp=sharing) · [Publication entry](https://aryanaditta.github.io/academic/publications.html#sensestick)
+
+Supervisor: Prof. A. B. M. Aowlad Hossain, Department of ECE, KUET.
+
 The published system integrates Bangla-English contextual feedback, camera-based perception, OCR, QR/barcode and color utilities, staircase/road-sign/zebra-crossing perception, biomedical monitoring, fall/stick-recovery alerting, IoT caregiver support and a TinyML-compatible biomedical reliability gate.
 
 ## Repository scope and publication evolution
@@ -49,4 +53,4 @@ This distinction is intentional: the repository documents the engineering projec
 
 SenseStick represents my broader engineering background in embedded systems, computer vision, sensing and applied machine learning. My current primary research directions are RF/mmWave IC design and VLSI/EDA.
 
-[GitHub Profile](https://github.com/AryanAditta) · [Google Scholar](https://scholar.google.com/citations?user=Id4ByyUAAAAJ&hl=en) · [RF/mmWave Research](https://aryanaditta.github.io/rfic-academic/) · [VLSI/EDA Research](https://aryanaditta.github.io/eda-academic/)
+[GitHub Profile](https://github.com/AryanAditta) · [Google Scholar](https://scholar.google.com/citations?user=Id4ByyUAAAAJ&hl=en) · [Academic Website](https://aryanaditta.github.io/academic/)
