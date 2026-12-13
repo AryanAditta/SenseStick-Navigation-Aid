@@ -49,6 +49,10 @@ This distinction is intentional: the repository documents the engineering projec
 - [`model/`](model/) — model assets used by the project
 - [`Report_ECE_3200.pdf`](Report_ECE_3200.pdf) — earlier project report
 
+## Contributors
+
+- [Preeto Pritam](https://github.com/preetopritam) · [preeto.pritam@gmail.com](mailto:preeto.pritam@gmail.com)
+
 ## Academic context
 
 SenseStick represents my broader engineering background in embedded systems, computer vision, sensing and applied machine learning. My current primary research directions are RF/mmWave IC design and VLSI/EDA.
